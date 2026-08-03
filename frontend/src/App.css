@@ -1,0 +1,65 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: #f4f6f9;
+}
+
+.container {
+  width: 700px;
+  margin: 40px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0,0,0,.2);
+}
+
+h1 {
+  color: #2563eb;
+  margin-bottom: 30px;
+}
+
+input[type="file"] {
+  margin-bottom: 20px;
+}
+
+.preview {
+  width: 350px;
+  border-radius: 10px;
+  border: 3px solid #2563eb;
+  margin-bottom: 20px;
+}
+
+button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 14px 30px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 17px;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+code {
+  display: block;
+  margin-top: 20px;
+  background: #efefef;
+  padding: 15px;
+  border-radius: 8px;
+  word-wrap: break-word;
+}
+
+h2 {
+  color: green;
+  margin-top: 20px;
+}

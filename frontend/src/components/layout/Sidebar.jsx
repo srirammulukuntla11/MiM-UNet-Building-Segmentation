@@ -1,80 +1,64 @@
- // Sidebar component
 import { NavLink } from "react-router-dom";
-
 import {
-    FaHome,
-    FaSatellite,
-    FaChartPie,
-    FaHistory,
-    FaInfoCircle
+  FaThLarge,
+  FaCrosshairs,
+  FaChartPie,
+  FaHistory,
+  FaInfoCircle,
+  FaTimes,
+  FaLayerGroup,
 } from "react-icons/fa";
 
-export default function Sidebar() {
+export default function Sidebar({ isOpen, onClose }) {
+  const navItems = [
+    { to: "/", label: "Dashboard", icon: <FaThLarge /> },
+    { to: "/predict", label: "Predict", icon: <FaCrosshairs /> },
+    { to: "/analytics", label: "Analytics", icon: <FaChartPie /> },
+    { to: "/history", label: "History", icon: <FaHistory /> },
+    { to: "/about", label: "About", icon: <FaInfoCircle /> },
+  ];
 
-    return (
+  return (
+    <aside className={`sidebar ${isOpen ? "open" : ""}`}>
+      {/* Brand Header */}
+      <div className="sidebar-brand-wrapper">
+        <div className="sidebar-brand">
+          <div className="brand-icon-box">
+            <FaLayerGroup className="brand-icon" />
+          </div>
+          <div className="brand-text">
+            <h2>MiM-UNet</h2>
+            <span>AI BUILDING SEGMENTATION</span>
+          </div>
+        </div>
 
-        <aside className="sidebar">
+        {/* Mobile close button */}
+        <button
+          className="sidebar-close-btn"
+          onClick={onClose}
+          aria-label="Close navigation"
+        >
+          <FaTimes />
+        </button>
+      </div>
 
-            <div className="logo">
-
-                🛰️
-
-                <h2>MiM-UNet</h2>
-
-            </div>
-
-            <nav>
-
-                <NavLink to="/">
-
-                    <FaHome />
-
-                    Dashboard
-
-                </NavLink>
-
-                <NavLink to="/predict">
-
-                    <FaSatellite />
-
-                    Predict
-
-                </NavLink>
-
-                <NavLink to="/analytics">
-
-                    <FaChartPie />
-
-                    Analytics
-
-                </NavLink>
-
-                <NavLink to="/history">
-
-                    <FaHistory />
-
-                    History
-
-                </NavLink>
-
-                <NavLink to="/about">
-
-                    <FaInfoCircle />
-
-                    About
-
-                </NavLink>
-
-            </nav>
-
-            <div className="sidebar-footer">
-
-                Version 2.0
-
-            </div>
-
-        </aside>
-
-    );
-
+      {/* Navigation Links */}
+      <nav className="sidebar-nav">
+        {navItems.map((item) => (
+          <NavLink
+            key={item.to}
+            to={item.to}
+            end={item.to === "/"}
+            onClick={onClose}
+            className={({ isActive }) =>
+              `sidebar-nav-item ${isActive ? "active" : ""}`
+            }
+          >
+            <span className="nav-icon">{item.icon}</span>
+            <span className="nav-label">{item.label}</span>
+          </NavLink>
+        ))}
+      </nav>
+    </aside>
+  );
 }

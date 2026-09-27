@@ -1,82 +1,31 @@
- // InfoCard component
-import { FaDatabase, FaMicrochip } from "react-icons/fa";
+import { FaBrain, FaDatabase, FaBullseye, FaBolt } from "react-icons/fa";
 
 export default function InfoCard() {
+  const specs = [
+    { label: "Model", value: "MiM-UNet", icon: <FaBrain /> },
+    { label: "Dataset", value: "WHU Building Dataset", icon: <FaDatabase /> },
+    { label: "Task", value: "Binary Building Segmentation", icon: <FaBullseye /> },
+    { label: "Framework", value: "PyTorch", icon: <FaBolt /> },
+  ];
+
   return (
-    <div className="info-grid">
-
-      <div className="info-card">
-
-        <h2>
-          <FaDatabase /> Dataset Information
-        </h2>
-
-        <table>
-
-          <tbody>
-
-            <tr>
-              <td>Dataset</td>
-              <td>WHU Building Dataset</td>
-            </tr>
-
-            <tr>
-              <td>Classes</td>
-              <td>2</td>
-            </tr>
-
-            <tr>
-              <td>Image Size</td>
-              <td>512 × 512</td>
-            </tr>
-
-            <tr>
-              <td>Format</td>
-              <td>PNG</td>
-            </tr>
-
-          </tbody>
-
-        </table>
-
+    <section className="model-spec-section">
+      <div className="section-header">
+        <span className="section-eyebrow">SPECIFICATIONS</span>
+        <h2>Model Information</h2>
       </div>
 
-      <div className="info-card">
-
-        <h2>
-          <FaMicrochip /> Model Information
-        </h2>
-
-        <table>
-
-          <tbody>
-
-            <tr>
-              <td>Architecture</td>
-              <td>MiM-UNet</td>
-            </tr>
-
-            <tr>
-              <td>Framework</td>
-              <td>PyTorch</td>
-            </tr>
-
-            <tr>
-              <td>Task</td>
-              <td>Semantic Segmentation</td>
-            </tr>
-
-            <tr>
-              <td>Backend</td>
-              <td>FastAPI</td>
-            </tr>
-
-          </tbody>
-
-        </table>
-
+      <div className="compact-specs-grid">
+        {specs.map((spec, index) => (
+          <div key={index} className="compact-spec-card">
+            <div className="compact-spec-icon">{spec.icon}</div>
+            <div className="compact-spec-details">
+              <span className="compact-spec-label">{spec.label}</span>
+              <span className="compact-spec-val">{spec.value}</span>
+            </div>
+          </div>
+        ))}
       </div>
-
-    </div>
+    </section>
   );
 }

@@ -1,60 +1,110 @@
-/* navbar css */
-.navbar{
+/* ==========================================================================
+   Navbar Styles (Clean, Compact & Minimal)
+   ========================================================================== */
 
-height:80px;
-
-background:white;
-
-display:flex;
-
-justify-content:space-between;
-
-align-items:center;
-
-padding:0 35px;
-
-box-shadow:0 5px 15px rgba(0,0,0,.08);
-
+.navbar {
+  height: 64px;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 36px;
+  flex-shrink: 0;
+  z-index: 10;
 }
 
-.navbar-right{
-
-display:flex;
-
-align-items:center;
-
-gap:20px;
-
+.navbar-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
 }
 
-.navbar button{
-
-width:45px;
-
-height:45px;
-
-border:none;
-
-border-radius:50%;
-
-background:#2563eb;
-
-color:white;
-
-font-size:18px;
-
+.mobile-menu-btn {
+  display: none;
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text-primary);
+  font-size: 15px;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all var(--transition-fast);
 }
 
-.profile{
+.mobile-menu-btn:hover {
+  background: var(--surface-hover);
+  border-color: var(--border-strong);
+}
 
-display:flex;
+.navbar-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text-primary);
+  letter-spacing: -0.01em;
+  line-height: 1.2;
+  margin: 0;
+}
 
-align-items:center;
+.navbar-right {
+  display: flex;
+  align-items: center;
+}
 
-gap:10px;
+/* Analyze Image CTA Button */
+.navbar-cta-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--primary);
+  color: white;
+  padding: 8px 18px;
+  border-radius: var(--radius-md);
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all var(--transition-fast);
+  box-shadow: 0 1px 2px rgba(37, 99, 235, 0.2);
+}
 
-font-size:18px;
+.navbar-cta-btn:hover {
+  background: var(--primary-hover);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 10px rgba(37, 99, 235, 0.3);
+}
 
-font-weight:600;
+/* Responsive Navbar */
+@media (max-width: 1024px) {
+  .navbar {
+    padding: 0 24px;
+  }
+}
 
+@media (max-width: 768px) {
+  .navbar {
+    padding: 0 16px;
+    height: 60px;
+  }
+
+  .mobile-menu-btn {
+    display: flex;
+  }
+
+  .navbar-title {
+    font-size: 14.5px;
+  }
+
+  .navbar-cta-btn {
+    padding: 7px 14px;
+    font-size: 12.5px;
+  }
+}
+
+@media (max-width: 480px) {
+  .navbar-title {
+    font-size: 13.5px;
+  }
 }

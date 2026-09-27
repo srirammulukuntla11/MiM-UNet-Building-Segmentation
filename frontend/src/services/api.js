@@ -5,4 +5,9 @@ const api = axios.create({
     timeout: 30000,
 });
 
-export default api;
+export const getAnalytics = async () => {
+    const response = await api.get("/analytics");
+    return response.data;
+};
+
+export default api;

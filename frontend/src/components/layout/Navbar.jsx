@@ -1,41 +1,26 @@
- // Navbar component
-import {
-    FaBell,
-    FaUserCircle
-} from "react-icons/fa";
+import { FaBars } from "react-icons/fa";
+import { Link } from "react-router-dom";
 
-export default function Navbar() {
+export default function Navbar({ onToggleMenu }) {
+  return (
+    <header className="navbar">
+      <div className="navbar-left">
+        <button
+          className="mobile-menu-btn"
+          onClick={onToggleMenu}
+          aria-label="Toggle navigation menu"
+        >
+          <FaBars />
+        </button>
 
-    return (
+        <h1 className="navbar-title">MiM-UNet Building Segmentation</h1>
+      </div>
 
-        <header className="navbar">
-
-            <div>
-
-                <h2>MiM-UNet AI Dashboard</h2>
-
-            </div>
-
-            <div className="navbar-right">
-
-                <button>
-
-                    <FaBell />
-
-                </button>
-
-                <div className="profile">
-
-                    <FaUserCircle />
-
-                    <span>Sriram</span>
-
-                </div>
-
-            </div>
-
-        </header>
-
-    );
-
+      <div className="navbar-right">
+        <Link to="/predict" className="navbar-cta-btn">
+          <span>Analyze Image</span>
+        </Link>
+      </div>
+    </header>
+  );
 }

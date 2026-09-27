@@ -1,56 +1,53 @@
 import {
   FaImage,
   FaClock,
-  FaBullseye,
   FaBuilding,
+  FaBullseye,
 } from "react-icons/fa";
 
-const stats = [
-  {
-    title: "Predictions",
-    value: "120",
-    icon: <FaImage />,
-    color: "#2563eb",
-  },
-  {
-    title: "Avg Time",
-    value: "0.42 s",
-    icon: <FaClock />,
-    color: "#10b981",
-  },
-  {
-    title: "Accuracy",
-    value: "96.8%",
-    icon: <FaBullseye />,
-    color: "#f59e0b",
-  },
-  {
-    title: "Buildings",
-    value: "37.5%",
-    icon: <FaBuilding />,
-    color: "#ef4444",
-  },
-];
+export default function StatsCards({ data }) {
+  const stats = [
+    {
+      title: "Total Predictions",
+      value: data?.total_predictions !== undefined ? data.total_predictions : 0,
+      icon: <FaImage />,
+      colorClass: "primary",
+    },
+    {
+      title: "Avg Inference Time",
+      value: data?.average_time || "0.00 s",
+      icon: <FaClock />,
+      colorClass: "success",
+    },
+    {
+      title: "Building Coverage",
+      value:
+        data?.average_coverage ||
+        (data?.building_percentage !== undefined
+          ? `${data.building_percentage}%`
+          : "0.0%"),
+      icon: <FaBuilding />,
+      colorClass: "warning",
+    },
+    {
+      title: "Model Accuracy",
+      value: "97.91%",
+      icon: <FaBullseye />,
+      colorClass: "accent",
+    },
+  ];
 
-export default function StatsCards() {
   return (
-    <div className="analytics-stats">
+    <div className="analytics-stats-grid">
       {stats.map((item, index) => (
-        <div
-          className="analytics-card"
-          key={index}
-          style={{ borderTop: `5px solid ${item.color}` }}
-        >
-          <div
-            className="analytics-icon"
-            style={{ color: item.color }}
-          >
-            {item.icon}
+        <div className="analytics-stat-card" key={index}>
+          <div className="stat-card-top">
+            <span className="stat-card-title">{item.title}</span>
+            <div className={`stat-card-icon ${item.colorClass}`}>
+              {item.icon}
+            </div>
           </div>
-
-          <h2>{item.value}</h2>
-
-          <p>{item.title}</p>
+          <div className="stat-card-value">{item.value}</div>
         </div>
       ))}
     </div>

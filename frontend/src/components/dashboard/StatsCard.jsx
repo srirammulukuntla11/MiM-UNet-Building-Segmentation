@@ -1,32 +1,29 @@
- // StatsCard component
 export default function StatsCard({
-    title,
-    value,
-    color,
-    icon
+  title,
+  value,
+  subtitle,
+  icon,
+  badge,
+  badgeType = "primary",
 }) {
-
-    return (
-
-        <div
-            className="stats-card"
-            style={{
-                borderTop:`5px solid ${color}`
-            }}
-        >
-
-            <div className="stats-icon">
-
-                {icon}
-
-            </div>
-
-            <h2>{value}</h2>
-
-            <p>{title}</p>
-
+  return (
+    <div className="metric-card">
+      <div className="metric-card-header">
+        <div className="metric-icon-box">
+          {icon}
         </div>
+        {badge && (
+          <span className={`metric-badge ${badgeType}`}>
+            {badge}
+          </span>
+        )}
+      </div>
 
-    );
-
+      <div className="metric-card-body">
+        <div className="metric-value">{value}</div>
+        <div className="metric-title">{title}</div>
+        {subtitle && <div className="metric-subtitle">{subtitle}</div>}
+      </div>
+    </div>
+  );
 }

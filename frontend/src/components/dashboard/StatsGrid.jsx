@@ -1,69 +1,59 @@
- // StatsGrid component
-import {
-FaImage,
-FaBullseye,
-FaServer,
-FaClock
-} from "react-icons/fa";
-
+import { FaImage, FaClock, FaBuilding, FaBullseye } from "react-icons/fa";
 import StatsCard from "./StatsCard";
 
-export default function StatsGrid(){
+export default function StatsGrid({ data, loading }) {
+  const predictionsCount =
+    data?.total_predictions !== undefined ? data.total_predictions : 0;
+  const avgTime = data?.average_time || "0.00 s";
+  const avgCoverage =
+    data?.average_coverage ||
+    (data?.building_percentage !== undefined ? `${data.building_percentage}%` : "0.0%");
 
-return(
+  return (
+    <div className="dashboard-metrics-section">
+      <div className="section-header">
+        <span className="section-eyebrow">TELEMETRY & PERFORMANCE</span>
+        <h2>Operational Metrics</h2>
+        <p>Live inference performance aggregated across active segmentation history.</p>
+      </div>
 
-<div className="stats-grid">
+      <div className="stats-grid">
+        <StatsCard
+          title="Predictions"
+          value={loading ? "..." : predictionsCount}
+          subtitle="Total inference executions"
+          badge="Live History"
+          badgeType="primary"
+          icon={<FaImage />}
+        />
 
-<StatsCard
+        <StatsCard
+          title="Avg Inference Time"
+          value={loading ? "..." : avgTime}
+          subtitle="Processing latency per tile"
+          badge="FastAPI"
+          badgeType="success"
+          icon={<FaClock />}
+        />
 
-title="Images Processed"
+        <StatsCard
+          title="Building Coverage"
+          value={loading ? "..." : avgCoverage}
+          subtitle="Detected footprint density"
+          badge="Dynamic"
+          badgeType="warning"
+          icon={<FaBuilding />}
+        />
 
-value="820"
-
-color="#2563eb"
-
-icon={<FaImage/>}
-
-/>
-
-<StatsCard
-
-title="Model Accuracy"
-
-value="96.8%"
-
-color="#10b981"
-
-icon={<FaBullseye/>}
-
-/>
-
-<StatsCard
-
-title="Backend"
-
-value="ONLINE"
-
-color="#f59e0b"
-
-icon={<FaServer/>}
-
-/>
-
-<StatsCard
-
-title="Avg Prediction"
-
-value="0.48s"
-
-color="#ef4444"
-
-icon={<FaClock/>}
-
-/>
-
-</div>
-
-);
-
+        <StatsCard
+          title="Model Accuracy"
+          value="97.91%"
+          subtitle="WHU Test Set (2,416 Tiles)"
+          badge="Benchmark"
+          badgeType="accent"
+          icon={<FaBullseye />}
+        />
+      </div>
+    </div>
+  );
 }

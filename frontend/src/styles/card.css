@@ -1,0 +1,64 @@
+/* card css */
+.info-grid{
+
+display:grid;
+
+grid-template-columns:1fr 1fr;
+
+gap:25px;
+
+margin-top:35px;
+
+}
+
+.info-card{
+
+background:white;
+
+padding:30px;
+
+border-radius:20px;
+
+box-shadow:0 8px 25px rgba(0,0,0,.08);
+
+}
+
+.info-card h2{
+
+display:flex;
+
+align-items:center;
+
+gap:10px;
+
+margin-bottom:20px;
+
+color:#2563eb;
+
+}
+
+.info-card table{
+
+width:100%;
+
+border-collapse:collapse;
+
+}
+
+.info-card td{
+
+padding:14px 0;
+
+border-bottom:1px solid #eee;
+
+}
+
+.info-card td:first-child{
+
+font-weight:bold;
+
+width:45%;
+
+color:#555;
+
+}

@@ -9,6 +9,14 @@ app = FastAPI(
     title="MiM-UNet Building Segmentation API",
     version="1.0.0"
 )
+from fastapi.staticfiles import StaticFiles
+import os
+
+app.mount(
+    "/outputs",
+    StaticFiles(directory=os.path.join(os.path.dirname(__file__), "outputs")),
+    name="outputs",
+)
 
 
 app.add_middleware(

@@ -1,0 +1,67 @@
+/* about css */
+.about-page{
+
+max-width:1000px;
+
+margin:auto;
+
+}
+
+.about-title{
+
+font-size:38px;
+
+margin-bottom:30px;
+
+font-weight:700;
+
+}
+
+.about-card{
+
+background:white;
+
+padding:30px;
+
+border-radius:18px;
+
+margin-bottom:25px;
+
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+}
+
+.about-card h2{
+
+margin-bottom:20px;
+
+color:#2563eb;
+
+}
+
+.about-card p{
+
+line-height:1.8;
+
+color:#555;
+
+font-size:17px;
+
+}
+
+.about-card ul,
+.about-card ol{
+
+padding-left:22px;
+
+line-height:2;
+
+color:#555;
+
+}
+
+.about-card li{
+
+margin-bottom:8px;
+
+}   

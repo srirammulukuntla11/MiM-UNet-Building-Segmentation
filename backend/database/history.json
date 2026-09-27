@@ -1,0 +1,98 @@
+[
+    {
+        "id": "3a9109a1-283c-4ee1-bf2a-8bc1a7f65cc2",
+        "date": "03-08-2026 20:45",
+        "original": "http://127.0.0.1:8000/outputs/9efa818e-9e35-4f4c-8051-209d4caf5deb_preview.png",
+        "prediction": "http://127.0.0.1:8000/outputs/93e18c52-b6c5-4017-ab03-94d0aa51f0f6.png",
+        "time": "0.42 s",
+        "coverage": "37.5%"
+    },
+    {
+        "id": "a2427363-6baf-4b77-bc8d-36a8f12d7fcf",
+        "date": "03-08-2026 20:47",
+        "original": "http://127.0.0.1:8000/outputs/117f27df-039a-45ab-9c36-8f7726800978_preview.png",
+        "prediction": "http://127.0.0.1:8000/outputs/4f58d437-7226-4444-ba31-42f92fbe299d.png",
+        "time": "0.42 s",
+        "coverage": "37.5%"
+    },
+    {
+        "id": "fa044e00-1cfe-443f-8a52-3ec60ea11acf",
+        "date": "04-08-2026 11:39",
+        "original": "http://127.0.0.1:8000/outputs/6957b8db-ef99-4fa9-b4e5-acd1282fe998_preview.png",
+        "prediction": "http://127.0.0.1:8000/outputs/02167517-f64e-4311-ac17-2cc4a45645d8.png",
+        "time": "0.42 s",
+        "coverage": "37.5%"
+    },
+    {
+        "id": "07e17487-8496-4635-8802-2b2d9fcf0550",
+        "date": "04-08-2026 12:10",
+        "original": "http://127.0.0.1:8000/outputs/f5bb1570-4820-4d35-afb8-2046663277d7_preview.png",
+        "prediction": "http://127.0.0.1:8000/outputs/35519534-e6b3-4dcb-b538-11511a8d9db1.png",
+        "time": "0.42 s",
+        "coverage": "37.5%"
+    },
+    {
+        "id": "3a712525-9094-42c0-8015-89d2a690cebe",
+        "date": "13-08-2026 19:11",
+        "original": "http://127.0.0.1:8000/outputs/c5b81fd0-9219-46e8-b64e-23b536c2b5fe_preview.png",
+        "prediction": "http://127.0.0.1:8000/outputs/da65390c-5650-4b11-9ba9-af23ad764e84.png",
+        "time": "0.42 s",
+        "coverage": "37.5%"
+    },
+    {
+        "id": "5df582d7-a60c-426e-888f-2e94a3bded75",
+        "date": "13-08-2026 19:16",
+        "original": "http://127.0.0.1:8000/outputs/aa851dca-aee3-4058-a890-234ddf987c63_preview.png",
+        "prediction": "http://127.0.0.1:8000/outputs/ce50bb2c-8b66-4523-b622-91807016d5b4.png",
+        "time": "0.42 s",
+        "coverage": "37.5%"
+    },
+    {
+        "id": "811a0e2e-6fdb-441f-9ac5-0287215ae5d2",
+        "date": "13-08-2026 19:18",
+        "original": "http://127.0.0.1:8000/outputs/227bf4eb-a88d-428b-8d2a-9c1eaeabef4c_preview.png",
+        "prediction": "http://127.0.0.1:8000/outputs/2ac10cf0-f280-444e-bf2d-7aa689eb95e9.png",
+        "time": "0.42 s",
+        "coverage": "37.5%"
+    },
+    {
+        "id": "96716f11-321f-4f59-b788-718f53784058",
+        "date": "22-08-2026 09:46",
+        "original": "http://127.0.0.1:8000/outputs/832c48ca-ddf2-4acb-b3ac-6db2bd462289_preview.png",
+        "prediction": "http://127.0.0.1:8000/outputs/4d80e30e-1a8b-4367-8b90-495cf1b26682.png",
+        "time": "0.42 s",
+        "coverage": "37.5%"
+    },
+    {
+        "id": "ce09bc98-c7a2-460f-9718-c458ba18eb93",
+        "date": "22-08-2026 10:56",
+        "original": "http://127.0.0.1:8000/outputs/a7467823-5883-44d7-a248-3bcebf551c80_preview.png",
+        "prediction": "http://127.0.0.1:8000/outputs/41a51cc0-ca6f-46ed-b8b3-6a4c50ceae95.png",
+        "time": "0.42 s",
+        "coverage": "37.5%"
+    },
+    {
+        "id": "51a8185f-3096-4987-b194-14c94fedb5d1",
+        "date": "26-09-2026 18:37",
+        "original": "http://127.0.0.1:8000/outputs/2a16b235-81ac-429e-868d-4629184ca490_preview.png",
+        "prediction": "http://127.0.0.1:8000/outputs/4f7a92cb-a123-4ec2-8d76-3e41741166b3.png",
+        "time": "0.42 s",
+        "coverage": "37.5%"
+    },
+    {
+        "id": "723165ac-14e5-4b27-bc5b-d0c2c358358e",
+        "date": "27-09-2026 12:41",
+        "original": "http://127.0.0.1:8000/outputs/4a1a229d-7e34-49a0-9414-845072b52171_preview.png",
+        "prediction": "http://127.0.0.1:8000/outputs/ec51a368-9a41-45d2-aadc-5f8af10f664a.png",
+        "time": "0.42 s",
+        "coverage": "37.5%"
+    },
+    {
+        "id": "59759cd3-29d2-4adc-80f4-87851ecb0334",
+        "date": "27-09-2026 12:44",
+        "original": "http://127.0.0.1:8000/outputs/cf58f841-be98-4e87-8410-a6c84d19cf85_preview.png",
+        "prediction": "http://127.0.0.1:8000/outputs/609f8eb7-da5b-4fde-87b7-dbba1cc9af3a.png",
+        "time": "0.42 s",
+        "coverage": "37.5%"
+    }
+]
